@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://samio-three.vercel.app"><img src="https://img.shields.io/badge/Portfolio-samio--three.vercel.app-d2042d?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/samayshetty"><img src="https://img.shields.io/badge/LinkedIn-samayshetty-160a0e?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/samayshetty"><img src="https://img.shields.io/badge/LinkedIn-samayshetty-160a0e?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://samio-three.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-160a0e?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
   <a href="mailto:samayshetty1234@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-160a0e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -37,10 +37,10 @@ Computer Science engineer (B.E., 2022 – 2026, CGPA 9.23) and **Data Engineer I
 
 | | |
 |---|---|
-| **Processing** | ![PySpark](https://img.shields.io/badge/PySpark-160a0e?style=flat-square&logo=apachespark&logoColor=ff3a5c) ![Databricks](https://img.shields.io/badge/Databricks-160a0e?style=flat-square&logo=databricks&logoColor=ff3a5c) ![dbt](https://img.shields.io/badge/dbt-160a0e?style=flat-square&logo=dbt&logoColor=ff3a5c) ![pandas](https://img.shields.io/badge/pandas-160a0e?style=flat-square&logo=pandas&logoColor=ff3a5c) |
+| **Processing** | ![PySpark](https://img.shields.io/badge/PySpark-160a0e?style=flat-square&logo=apachespark&logoColor=ff3a5c) ![Databricks](https://img.shields.io/badge/Databricks-160a0e?style=flat-square&logo=databricks&logoColor=ff3a5c) ![dbt](https://img.shields.io/badge/dbt-160a0e?style=flat-square) ![pandas](https://img.shields.io/badge/pandas-160a0e?style=flat-square&logo=pandas&logoColor=ff3a5c) |
 | **Streaming & orchestration** | ![Kafka](https://img.shields.io/badge/Kafka%20%2F%20Redpanda-160a0e?style=flat-square&logo=apachekafka&logoColor=ff3a5c) ![Airflow](https://img.shields.io/badge/Airflow-160a0e?style=flat-square&logo=apacheairflow&logoColor=ff3a5c) |
 | **Storage** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-160a0e?style=flat-square&logo=postgresql&logoColor=ff3a5c) ![DuckDB](https://img.shields.io/badge/DuckDB-160a0e?style=flat-square&logo=duckdb&logoColor=ff3a5c) ![Redis](https://img.shields.io/badge/Redis-160a0e?style=flat-square&logo=redis&logoColor=ff3a5c) ![SQL Server](https://img.shields.io/badge/SQL%20Server-160a0e?style=flat-square) ![Delta Lake](https://img.shields.io/badge/Delta%20Lake-160a0e?style=flat-square&logo=delta&logoColor=ff3a5c) |
-| **Cloud & tooling** | ![AWS S3](https://img.shields.io/badge/AWS%20S3-160a0e?style=flat-square&logo=amazons3&logoColor=ff3a5c) ![Docker](https://img.shields.io/badge/Docker-160a0e?style=flat-square&logo=docker&logoColor=ff3a5c) ![Python](https://img.shields.io/badge/Python-160a0e?style=flat-square&logo=python&logoColor=ff3a5c) ![Git](https://img.shields.io/badge/Git-160a0e?style=flat-square&logo=git&logoColor=ff3a5c) |
+| **Cloud & tooling** | ![AWS S3](https://img.shields.io/badge/AWS%20S3-160a0e?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-160a0e?style=flat-square&logo=docker&logoColor=ff3a5c) ![Python](https://img.shields.io/badge/Python-160a0e?style=flat-square&logo=python&logoColor=ff3a5c) ![Git](https://img.shields.io/badge/Git-160a0e?style=flat-square&logo=git&logoColor=ff3a5c) |
 | **Analytics (supporting)** | ![Power BI](https://img.shields.io/badge/Power%20BI-160a0e?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-160a0e?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-160a0e?style=flat-square&logo=scikitlearn&logoColor=ff3a5c) |
 
 ### Research
