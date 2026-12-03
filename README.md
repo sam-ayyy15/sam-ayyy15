@@ -17,12 +17,12 @@ Computer Science engineer (B.E., 2022 – 2026, CGPA 9.23) and **Data Engineer I
 - 🧪 I test pipelines by breaking them: hard kills, replays, clock skew
 - 📄 2 papers on IEEE Xplore
 
-<img src="assets/facts.svg" width="100%" alt="55 tests in CI · 10 failure scenarios injected · 2 IEEE papers · 9.23 CGPA" />
+<img src="assets/facts.svg" width="100%" alt="65 tests in CI · 10/10 run checks pass · 2 IEEE papers · 9.23 CGPA" />
 
 ### Pipelines I've built
 
 <a href="https://github.com/sam-ayyy15/realtime-inventory-sync-engine">
-  <img src="assets/project-inventory.svg" width="100%" alt="Inventory Synchronization Engine: Redpanda to a validator (Avro, Great Expectations, Redis dedup) to Spark Structured Streaming, tiered across Postgres, DuckDB and Parquet. 55 tests in CI, 10 failure scenarios." />
+  <img src="assets/project-inventory.svg" width="100%" alt="Inventory Synchronization Engine: a real UK retail trading day replayed through Redpanda, a validator (Avro, rules, Redis dedup) and Spark Structured Streaming into Postgres, served by FastAPI that returns 503 on stale data. 65 tests in CI." />
 </a>
 
 <a href="https://github.com/sam-ayyy15/realtime-flight-data-pipeline">
