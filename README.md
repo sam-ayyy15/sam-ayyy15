@@ -1,9 +1,9 @@
-<a href="https://samio-three.vercel.app">
+<a href="https://samayshetty.in">
   <img src="assets/header.svg" width="100%" alt="Samay Shetty, Data Engineer. Builds batch and streaming pipelines with PySpark, Airflow and Kafka." />
 </a>
 
 <p align="center">
-  <a href="https://samio-three.vercel.app"><img src="https://img.shields.io/badge/Portfolio-samio--three.vercel.app-d2042d?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://samayshetty.in"><img src="https://img.shields.io/badge/Portfolio-samayshetty.in-d2042d?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/samayshetty"><img src="https://img.shields.io/badge/LinkedIn-samayshetty-160a0e?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://samio-three.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-160a0e?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
   <a href="mailto:samayshetty1234@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-160a0e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
